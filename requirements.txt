@@ -1,0 +1,6 @@
+inference  # For get_model from inference API
+supervision>=0.6.0  # For BoxAnnotator, LabelAnnotator, Detections
+opencv-python>=4.5.0  # For cv2 (OpenCV)
+pyttsx3>=2.90  # For text-to-speech functionality
+
+# pip install -r requirements.txt
